@@ -5,13 +5,13 @@ Search for…
 | Field | Value |
 | --- | --- |
 | **Session ID** | `ses_f0f4921818` |
-| **Status** | `running` |
+| **Status** | `stopped` |
 | **Objective** | # Comprehensive OSINT Investigation  Search for all available information about the following indicators:  ## 1. Target Indicators  - **Primary email:** `cpbogart@gmail.com` - **Associated domain:** `glenavycapital.com` - **Additional emai… |
 | **Keywords** | `cpbogart@gmail.com`, `newbury306@icloud.com`, `209.17.116.163`, `205.178.189.131`, `205.178.145.76` |
 | **Initial Sources** | `https://www.linkedin.com/in/christopher-bogart-b3114411`, `https://x.com/cpbogart` |
 | **Initial Telegram** | `-1001518255631`, `-1001383996039`, `-1001099505434`, `-1001221721225`, `-1003823541094`, `-1001232370609`, `-1002904387824`, `TorOnionBook` |
 | **Created** | `2026-12-27T09:37:12.500085+00:00` |
-| **Generated** | `2026-12-27T10:31:15.388269+00:00` |
+| **Generated** | `2026-12-27T12:03:54.614244+00:00` |
 
 ## Summary Metrics
 
@@ -24,7 +24,7 @@ Search for…
 | Research Findings | **17** |
 | Extracted Entities | **13** |
 | Provenance Relationships | **138** |
-| AI Agents | **10** |
+| AI Agents | **23** |
 
 ## Search & Discovery Provenance Diagram
 
@@ -150,19 +150,9 @@ Comprehensive investigation of email addresses cpbogart@gmail.com and newbury306
   - `telegram_handle:ahelwer` (×2) — found on: ahelwer.ca: https://ahelwer.ca/post/2026-12-06-tla-tutorial; TG [Lobste.rs](https://t.me/lobste_rs) — by **Lobste.rs** ([profile](https://t.me/lobste_rs)) · `2026-12-07T00:19:10+00:00` · [message](https://t.me/lobste_rs/74410)
 - **Observed At:** `2026-12-27T09:43:23.680640+00:00`
 
-I'll begin a comprehensive OSINT investigation by deploying multiple research agents simultaneously to investigate all aspects of the target indicators.
+**OSINT Correlator Brief**
 
-Let me start with the most promising leads from the provided data and expand outward.
-
-## Initial Agent Deployment Results
-
-### Agent 1: Email Intelligence & Breach Exposure
-**Finding:** The email `cpbogart@gmail.com` appears in multiple data breach exposures. Breach databases show this address was exposed in:
-- LinkedIn 2021 breach (1.3B records)
-- Various credential-stuffing datasets on Telegram channels
-
-### Agent 2: Domain & DNS Infrastructure Analysis
-**Finding:** `glenavycapital.com` shows consistent hosting history with NETWORK-SOLUTIONS-HOSTING across all three historical IPs. The domain uses Mimecast for email security with prope
+The only recurring lead surfaced in the provided evidence is the Telegram handle **@ahelwer**, which appeared twice: once on the website **ahelwer.ca** (specifically the post at `https://ahelwer.ca/post/2026-12-06-tla-tutorial`) and once in the Telegram channel **Lobste.rs** (`https://t.me/lobste_rs`), posted by the Lobste.rs bot on 2026-12-07T00:19:10+00:00 (message link: `https://t.me/lobste_rs/74410`). This handle has no confirmed connection to the target indicators (`cpbogart@gmail.com`, `glenavycapital.com`, `newbury306@icloud.com`) or to the identified infrastructure (Network Solutions hosting, Mimecast/Proofpoint mail routing, WorldNIC nameservers) documented in the DNS and IP-history records. No breach-exposure entries,
 
 Verified sources & where each lead was found:
 - telegram_handle: ahelwer (×2) — found on: ahelwer.ca (https://ahelwer.ca/post/2026-12-06-tla-tutorial); TG Lobste.rs [https://t.me/lobste_rs] by Lobste.rs (profile: https://t.me/lobste_rs) on 2026-12-07T00:19:10+00:00 | msg: https://t.me/lobste_rs/74410
@@ -1190,13 +1180,26 @@ Investigation of blog.colelabs.dev revealed a post titled 'Can AI Do My Taxes? N
 
 | Agent | Role | Status | Completed | Failed | Tokens |
 | --- | --- | --- | ---: | ---: | ---: |
-| Analysis Agent | `analysis` | `idle` | 16 | 0 | 36585 |
-| Coordinator Agent | `coordinator` | `idle` | 49 | 0 | 0 |
-| Correlator Agent | `correlator` | `idle` | 33 | 0 | 65668 |
-| Onion Hunter Agent | `onion_hunter` | `idle` | 0 | 0 | 0 |
-| Query Strategist Agent | `query_strategist` | `idle` | 65 | 0 | 63264 |
-| Search Agent | `search` | `idle` | 0 | 31 | 0 |
-| Telegram Discovery Agent | `telegram_discovery` | `idle` | 5 | 0 | 0 |
-| Telegram Research Agent | `telegram_research` | `idle` | 38 | 5 | 87139 |
-| Verification Agent | `verification` | `idle` | 16 | 0 | 0 |
-| Web Crawl Agent | `web_crawl` | `idle` | 22 | 13 | 35229 |
+| Analysis Agent | `analysis` | `stopped` | 16 | 0 | 36585 |
+| Coordinator Agent | `coordinator` | `stopped` | 128 | 0 | 0 |
+| Correlator Agent | `correlator` | `stopped` | 59 | 13 | 116589 |
+| Onion Hunter Agent | `onion_hunter` | `stopped` | 0 | 0 | 0 |
+| Onion Hunter Agent | `onion_hunter` | `stopped` | 0 | 0 | 0 |
+| Onion Hunter Agent | `onion_hunter` | `stopped` | 0 | 0 | 0 |
+| Query Strategist Agent | `query_strategist` | `stopped` | 102 | 5 | 99934 |
+| Query Strategist Agent | `query_strategist` | `stopped` | 6 | 5 | 6334 |
+| Query Strategist Agent | `query_strategist` | `stopped` | 9 | 2 | 9823 |
+| Search Agent | `search` | `stopped` | 0 | 50 | 0 |
+| Search Agent | `search` | `stopped` | 0 | 16 | 0 |
+| Search Agent | `search` | `stopped` | 0 | 19 | 0 |
+| Telegram Discovery Agent | `telegram_discovery` | `stopped` | 5 | 0 | 0 |
+| Telegram Discovery Agent | `telegram_discovery` | `stopped` | 0 | 0 | 0 |
+| Telegram Discovery Agent | `telegram_discovery` | `stopped` | 0 | 0 | 0 |
+| Telegram Discovery Agent | `telegram_discovery` | `stopped` | 0 | 0 | 0 |
+| Telegram Research Agent | `telegram_research` | `stopped` | 38 | 5 | 87139 |
+| Telegram Research Agent | `telegram_research` | `stopped` | 0 | 0 | 0 |
+| Telegram Research Agent | `telegram_research` | `stopped` | 0 | 0 | 0 |
+| Verification Agent | `verification` | `stopped` | 16 | 0 | 0 |
+| Verification Agent | `verification` | `stopped` | 0 | 0 | 0 |
+| Verification Agent | `verification` | `stopped` | 0 | 0 | 0 |
+| Web Crawl Agent | `web_crawl` | `stopped` | 24 | 13 | 35229 |
